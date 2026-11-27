@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solve for Reward</title>
+    <link rel="stylesheet" href="Nadal.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Solve for Reward</h1>
+        <p class="subtitle">Answer the math challenge and get your reward!</p>
+
+        <div class="score-box">
+            Score: <span id="score">0</span>
+        </div>
+
+        <div class="quiz-box">
+            <h2>Math Challenge</h2>
+
+            <div class="question" id="question">
+                5 + 3 = ?
+            </div>
+
+            <input type="number" id="answer"
+                placeholder="Enter your answer">
+
+            <button onclick="checkAnswer()">Submit Answer</button>
+
+            <p id="message"></p>
+        </div>
+
+        <button class="next-btn" onclick="nextQuestion()">
+            Next Question
+        </button>
+    </div>
+
+    <!-- Reward Popup -->
+    <div class="popup" id="rewardPopup">
+        <div class="popup-content">
+            <h2>Ampogi ni <strong><em>Elrick Nadal</em></strong> Search nyo sa fb</h2>
+
+            <img src="image.png" id="rewardImage" alt="Your reward">
+
+            <p>Congratulations! You got the correct answer!</p>
+
+            <button onclick="closeReward()">Continue</button>
+        </div>
+    </div>
+
+    <script src="Nadal.js"></script>
+</body>
+</html>
